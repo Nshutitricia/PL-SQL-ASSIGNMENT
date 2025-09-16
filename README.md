@@ -10,15 +10,15 @@
 ## Group Assignment Details
 
 - **Assignment**: Class Quiz (Group Work - 3 Students per Group)
-- **Submission Date**: 15/09/2025
+- **Submission Date**: 16/09/2025
 
 ## Group Members
 
 | Student Name      | Student ID | Email                    |
 | ----------------- | ---------- | ------------------------ |
-| [Tricia Nshuti]   | [27253]    | [nshutricia@gmail.com]   |
-| [Denyse Uwamwezi] | [27976]    | [uwamudenyse8@gmail.com] |
-| [Divine Izabayo]  | [27813]    | [izabayod05@gmail.com]   |
+| Tricia Nshuti   | 27253   | nshutricia@gmail.com   |
+| Denyse Uwamwezi | 27976    | uwamudenyse8@gmail.com |
+| Divine Izabayo  | 27813    | izabayod05@gmail.com   |
 
 ---
 
@@ -136,14 +136,14 @@ All screenshots referenced above are included in the `screenshots/` folder and a
 
 ## Key SQL Concepts Demonstrated
 
-- ✅ Normalization (1NF, 2NF, 3NF)
-- ✅ Referential Integrity
-- ✅ Data Validation Constraints
-- ✅ Primary and Foreign Key Relationships
-- ✅ **DDL**: CREATE TABLE, CREATE INDEX, CREATE VIEW
-- ✅ **DML**: INSERT, SELECT with complex queries
-- ✅ **DQL**: Advanced SELECT with joins and subqueries
-- ✅ **Constraints**: PRIMARY KEY, FOREIGN KEY, CHECK, NOT NULL, UNIQUE
+-  Normalization (1NF, 2NF, 3NF)
+-  Referential Integrity
+-  Data Validation Constraints
+-  Primary and Foreign Key Relationships
+-  **DDL**: CREATE TABLE, CREATE INDEX, CREATE VIEW
+-  **DML**: INSERT, SELECT with complex queries
+-  **DQL**: Advanced SELECT with joins and subqueries
+-  **Constraints**: PRIMARY KEY, FOREIGN KEY, CHECK, NOT NULL, UNIQUE
 
 ---
 
